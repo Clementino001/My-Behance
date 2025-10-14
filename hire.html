@@ -1,0 +1,1250 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hire</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/devicon--behance.svg" type="image/png">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <div class="position-sticky top-0" style="z-index: 1000; background-color: white;">
+        <nav class="navbar navbar-expand-lg ">
+            <div class="container-fluid px-4">
+                <a class="navbar-brand d-flex align-items-center justify-content-center ms-4" href="#">
+                    <img src="images/behance.png" alt="" width="100px">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <!-- Hamburger icon -->
+                    <span class="navbar-toggler-icon open-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarSupportedContent"
+                    style="width: 250px; transition: all 0.2s ease;">
+                    <!-- Cancel / Close button inside -->
+                    <button class="btn border-0 shadow-none me-auto mb-0 d-block d-lg-none" id="closeNavbar">
+                        &times;
+                    </button>
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0 d-flex align-items-center navItem">
+                        <li class="nav-item">
+                            <a class="nav-link fw-semibold fs-6 mb-0" href="index.html">Explore</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link fw-semibold fs-6 mb-0" href="#">Jobs</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link fw-semibold fs-6 mb-0" href="#">Client Work</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle fw-semibold fs-6 mb-0" href="#" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                Resources
+                                <i class="bi bi-chevron-down ms-1 fw-bolder" style="font-size: 12px !important;"></i>
+                            </a>
+                            <ul class="dropdown-menu drop-1"
+                                style="position: absolute; left: 0%; right: auto; transform: translateX(-20%);">
+                                <li><a class="dropdown-item fw-medium px-4 py-2" href="#"
+                                        style="font-size: 14px;">Overview</a></li>
+                                <li><a class="dropdown-item fw-medium px-4 py-2" href="#"
+                                        style="font-size: 14px;">Career
+                                        Guides</a></li>
+                                <li><a class="dropdown-item fw-medium px-4 py-2" href="#"
+                                        style="font-size: 14px;">Commisioned Projects</a></li>
+                                <li><a class="dropdown-item fw-medium px-4 py-2" href="#"
+                                        style="font-size: 14px;">Creative
+                                        Apprenticeship</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item d-none d-lg-flex">
+                            <hr class="mx-3" style="width: 1px; height: 20px; background-color: black;">
+                        </li>
+                        <li class="nav-item dropdown"
+                            style="display: flex; flex-direction: column; align-items: center;">
+                            <a class="nav-link active dropdown-toggle fw-semibold fs-6 mb-0" href="#" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                Hire
+                                <i class="bi bi-chevron-down ms-1 fw-bolder" style="font-size: 12px !important;"></i>
+                            </a>
+                            <div class="indicator" style="width: 51px; height: 2px; background-color: black;">
+                            </div>
+                            <ul class="dropdown-menu drop-1"
+                                style="width: 220px; position: absolute; left: 0%; right: auto; transform: translateX(-35%);">
+                                <li><a class="dropdown-item fw-medium py-2 d-flex gap-2" href="#"
+                                        style="font-size: 14px;">
+                                        <img src="images/hugeicons--job-search.svg" alt="" width="15px"> Hiring
+                                        Dashboard</a></li>
+                                <li><a class="dropdown-item fw-medium py-2 d-flex gap-2" href="#"
+                                        style="font-size: 14px;">
+                                        <img src="images/material-symbols-light--search.svg" alt="" width="15px">
+                                        Freelancers</a></li>
+                                <li><a class="dropdown-item fw-medium py-2 d-flex gap-2" href="#"
+                                        style="font-size: 14px;">
+                                        <img src="images/akar-icons--info.svg" alt="" width="15px"> Hiring On
+                                        Behance</a>
+                                </li>
+                                <li><a class="dropdown-item fw-medium py-2 d-flex gap-2" href="#"
+                                        style="font-size: 14px;">
+                                        <img src="images/gala--add.svg" alt="" width="15px"> Create New Job</a></li>
+                                <li class="dropdown-item">
+                                    <hr class="w-100 px-0">
+                                </li>
+                                <li><a class="dropdown-item py-2" href="#" style="font-size: 13px;">Logo Designers</a>
+                                </li>
+                                <li><a class="dropdown-item py-2" href="#" style="font-size: 13px;">Brand Designers</a>
+                                </li>
+                                <li><a class="dropdown-item py-2" href="#" style="font-size: 13px;">Website
+                                        Designers</a>
+                                </li>
+                                <li><a class="dropdown-item py-2" href="#" style="font-size: 13px;">Illustrators</a>
+                                </li>
+                                <li><a class="dropdown-item py-2" href="#" style="font-size: 13px;">Social Media
+                                        Designers</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown d-block d-lg-none">
+                            <a class="nav-link dropdown-toggle fw-semibold fs-6 mb-0" href="#" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                Share Work
+                                <i class="bi bi-chevron-down ms-1 fw-bolder" style="font-size: 12px !important;"></i>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li class="px-2" style="font-size: 11px;">Create a project</li>
+                                <li class="mt-2 px-2" style="font-size: 11px;">Create a service</li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown d-block d-lg-none">
+                            <a class="nav-link dropdown-toggle fw-semibold fs-6 mb-0 d-flex align-items-center d-lg-none gap-2"
+                                href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                <div class="rounded-pill"
+                                    style="width: 30px; height: 30px; background-image: url(images/imgi_1_230.png); background-size: cover; background-position: center;">
+                                </div>
+                                Me
+                                <i class="bi bi-chevron-down ms-1 fw-bolder" style="font-size: 12px !important;"></i>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <div class="py-2" style="display: flex; flex-direction: column; gap: 10px;">
+                                        <p class="ms-0 mb-0" style="font-size: 12px;">View as: Creative</p>
+                                        <div class="mx-0 d-flex justify-content-between">
+                                            <p class="fw-semibold mb-0 d-flex align-items-center gap-2"
+                                                style="font-size: 11px;">
+                                                <img src="images/iconoir--profile-circle.svg" alt="" width="20px">
+                                                Switch to Hirer
+                                            </p>
+                                            <img src="images/material-symbols-light--navigate-next.svg" alt="">
+                                        </div>
+                                        <hr class="w-100 m-0">
+                                        <p class="ms-0 mb-0 fw-semibold" style="font-size: 11px;">Edit My Availability
+                                        </p>
+                                        <p class="ms-0 mb-0" style="font-size: 12px;">Freelance (Available Now)</p>
+                                        <hr class="w-100 m-0">
+                                        <p class="ms-0 mb-0 fw-semibold" style="font-size: 11px;">Behance Profile</p>
+                                        <p class="ms-0 mb-0 fw-semibold" style="font-size: 11px;">Adobe Portfolio</p>
+                                        <p class="ms-0 mb-0 fw-semibold" style="font-size: 11px;">Stats & Insights</p>
+                                        <p class="ms-0 mb-0 fw-semibold" style="font-size: 11px;">Manage Freelance
+                                            Projects</p>
+                                        <p class="ms-0 mb-0 fw-semibold" style="font-size: 11px;">Purchases</p>
+                                        <p class="ms-0 mb-0 fw-semibold" style="font-size: 11px;">Services</p>
+                                        <hr class="w-100 m-0">
+                                        <p class="mx-0 mb-0 fw-semibold d-flex align-items-center justify-content-between"
+                                            style="font-size: 11px;">Manage Adobe ID
+                                            <img src="images/fluent--share-20-regular.svg" alt="" width="15px">
+                                        </p>
+                                        <p class="mx-0 mb-0 fw-semibold d-flex align-items-center justify-content-between"
+                                            style="font-size: 11px;">Help
+                                            <img src="images/fluent--share-20-regular.svg" alt="" width="15px">
+                                        </p>
+                                        <hr class="w-100 m-0">
+                                        <p class="ms-0 mb-0 fw-semibold" style="font-size: 11px;">Sign Out</p>
+                                    </div>
+                                </li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown d-block d-lg-none">
+                            <button class="btn fw-semibold rounded-pill text-white border-0"
+                                style="font-size: 13px; background: linear-gradient(90deg, #017BFD, #0021B0); justify-self: center; padding: 5px 40px;">Upgrade
+                                to <span class="px-1 rounded-2"
+                                    style="background-color: white; color: #0021B0; font-size: 10px;">PRO</span></button>
+                        </li>
+                        <li class="nav-item d-block d-lg-none">
+                            <a href="#"><img src="images/imgi_105_apple-app-store-button.svg" alt="" width="120px"></a>
+                        </li>
+                        <li class="nav-item d-block d-lg-none">
+                            <a href="#"><img src="images/imgi_106_google-play-button.svg" alt="" width="120px"></a>
+                        </li>
+                        <li class="nav-item dropdown d-block d-lg-none">
+                            <a class="nav-link dropdown-toggle fw-semibold mb-0" href="#" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false" style="font-size: 12px !important;">
+                                More on Behance
+                                <i class="bi bi-chevron-down ms-1 fw-bolder" style="font-size: 12px !important;"></i>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li class="px-2" style="font-size: 11px;">Careers at Behance</li>
+                                <li class="mt-2 px-2" style="font-size: 11px;">About Behance</li>
+                                <li class="mt-2 px-2" style="font-size: 11px;">Adobe Portfolio</li>
+                            </ul>
+                        </li>
+                        <li class="nav-item d-block d-lg-none">
+                            <a href="#" class="text-dark"
+                                style="font-size: 12px !important; text-decoration: none;">English</a>
+                        </li>
+                        <li class="nav-item d-block d-lg-none">
+                            <a href="#" class="text-dark"
+                                style="font-size: 12px !important; text-decoration: none;">TOU</a>
+                        </li>
+                        <li class="nav-item d-block d-lg-none">
+                            <a href="#" class="text-dark"
+                                style="font-size: 12px !important; text-decoration: none;">Privacy</a>
+                        </li>
+                        <li class="nav-item d-block d-lg-none">
+                            <a href="#" class="text-dark"
+                                style="font-size: 12px !important; text-decoration: none;">Community</a>
+                        </li>
+                        <li class="nav-item d-block d-lg-none">
+                            <a href="#" class="text-dark"
+                                style="font-size: 12px !important; text-decoration: none;">Help</a>
+                        </li>
+                        <li class="nav-item d-block d-lg-none">
+                            <a href="#" class="text-dark"
+                                style="font-size: 12px !important; text-decoration: none;">Cookie
+                                Preferences</a>
+                        </li>
+                        <li class="nav-item d-block d-lg-none">
+                            <a href="#" class="text-dark"
+                                style="font-size: 12px !important; text-decoration: none;">Don't
+                                sell or share my <br>personal information</a>
+                        </li>
+                        <li class="nav-item d-block d-lg-none">
+                            <a href="#" class="text-dark"><img src="images/imgi_132_default.png" alt=""
+                                    width="80px"></a>
+                        </li>
+                        <li class="nav-item d-block d-lg-none">
+                            <a href="#" class="text-dark" style="font-size: 12px !important; text-decoration: none;">Got
+                                to
+                                adobe.com</a>
+                        </li>
+                        <li class="nav-item d-block d-lg-none">
+                            <a href="#" class="text-dark" style="font-size: 12px !important; text-decoration: none;">Get
+                                Adobe Express free</a>
+                        </li>
+                    </ul>
+                </div>
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-center gap-2 navIcons flex-row flex-lg-row">
+                    <li class="nav-item d-none d-lg-flex drip">
+                        <a href="freetrial.html">
+                            <button class="btn rounded-pill fw-medium px-3 border-0 text-white"
+                                style="font-size: 13px; background: linear-gradient(90deg, #017BFD, #0021B0);">Start
+                                Free
+                                Trial</button>
+                        </a>
+                    </li>
+                    <li class="nav-item dropdown d-none d-lg-flex drip">
+                        <button id="hoverModalBtn" type="button"
+                            class="btn btn-outline-dark rounded-pill fw-medium px-3" style="font-size: 13px;">
+                            Share Work
+                        </button>
+                        <ul class="dropdown-menu"
+                            style=" position: absolute; left: 0%; right: auto; transform: translate(-35%, 22%);">
+                            <li>
+                                <div class="modal-content d-flex justify-content-center align-items-center"
+                                    style="width: 350px; height: 160px;">
+                                    <div class="px-2 rounded-1 d-flex align-items-center justify-content-between px-4"
+                                        style="background-color: #DEE8FF; height: 60px; width: 310px;">
+                                        <div class="d-flex gap-5">
+                                            <img src="images/streamline-ultimate--paper-write.svg" alt="">
+                                            <div class="">
+                                                <p class="fw-semibold mb-0" style="font-size: 15px; color: #2C74FF;">
+                                                    Project</p>
+                                                <p class="fw-semibold mb-0" style="font-size: 10px; color: #2C74FF;">
+                                                    Build a complete case
+                                                    study</p>
+                                            </div>
+                                        </div>
+                                        <img src="images/ep--right.svg" alt="">
+                                    </div>
+                                    <div class="px-2 rounded-1 d-flex align-items-center justify-content-between px-4 mt-2"
+                                        style="background-color: #DEE8FF; height: 60px; width: 310px;">
+                                        <div class="d-flex gap-5">
+                                            <img src="images/hugeicons--new-job.svg" alt="">
+                                            <div class="">
+                                                <p class="fw-semibold mb-0" style="font-size: 15px; color: #2C74FF;">
+                                                    Service</p>
+                                                <p class="fw-semibold mb-0" style="font-size: 10px; color: #2C74FF;">
+                                                    Showcase you freelance
+                                                    offerings</p>
+                                            </div>
+                                        </div>
+                                        <img src="images/ep--right.svg" alt="">
+                                    </div>
+                                </div>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown drip">
+                        <a href="#"><img src="images/imgi_20_default.png" alt="" width="16px"></a>
+
+                        <ul class="dropdown-menu shadow"
+                            style=" position: absolute !important; left: 0%; right: auto; transform: translate(-100%, 2%) !important;">
+                            <li>
+                                <div class="py-2"
+                                    style="width: 350px; height: 400px; display: flex; flex-direction: column; gap: 10px; align-items: center;">
+                                    <p class="fw-bold m-0" style="font-size: 16px;">Your Messages</p>
+                                    <hr class="w-100 m-0">
+                                    <div class="d-flex gap-3 align-items-center">
+                                        <p class="fw-semibold mb-0" style="color: #2C74FF; font-size: 13px;">Compose</p>
+                                        <hr class="m-0" style="height: 20px; width: 1px; background-color: #2C74FF;">
+                                        <p class="fw-semibold mb-0" style="color: #2C74FF; font-size: 13px;">View All
+                                        </p>
+                                    </div>
+                                    <hr class="w-100 m-0">
+                                    <p class="fw-semibold mt-5" style="font-size: 13px;">You dont have any Messages</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown drip">
+                        <a href="#"><img src="images/imgi_21_default.png" alt="" width="15px"></a>
+                        <ul class="dropdown-menu shadow"
+                            style=" position: absolute !important; left: 0%; right: auto; transform: translate(-110%, 5%) !important;">
+                            <li>
+                                <div class="py-2"
+                                    style="width: 350px; height: 200px; display: flex; flex-direction: column; gap: 10px; align-items: center;">
+                                    <p class="fw-bold m-0" style="font-size: 16px;">Your Notifications</p>
+                                    <hr class="w-100 m-0">
+                                    <p class="mt-5" style="font-size: 11px;">You have no new notifications</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown d-none d-lg-flex drip">
+                        <a href="#">
+                            <div class="rounded-pill"
+                                style="width: 30px; height: 30px; background-image: url(images/me.png); background-size: cover; background-position: center;">
+                            </div>
+                            <ul class="dropdown-menu"
+                                style=" position: absolute; left: 0%; right: auto; transform: translate(-84%, 1%);">
+                                <li>
+                                    <div class="py-2"
+                                        style="width: 300px; max-height: 450px; display: flex; flex-direction: column; gap: 10px; display: grid; overflow-y: scroll;">
+                                        <div class="rounded-pill"
+                                            style="background-image: url(images/me.png); width: 80px; height: 80px; background-size: cover; background-position: center; justify-self: center;">
+                                        </div>
+                                        <p class="fw-bold mb-0" style="font-size: 15px; justify-self: center;">Clement Adewale</p>
+                                        <p class="mb-0" style="font-size: 11px; justify-self: center;">
+                                            clementino950@gmail.com</p>
+                                        <button class="btn fw-semibold rounded-pill px-4 text-white border-0"
+                                            style="font-size: 13px; background: linear-gradient(90deg, #017BFD, #0021B0); justify-self: center;">Upgrade
+                                            to <span class="px-1 rounded-2"
+                                                style="background-color: white; color: #0021B0; font-size: 10px;">PRO</span></button>
+                                        <hr class="w-100 m-0">
+                                        <p class="ms-4 mb-0" style="font-size: 12px;">View as: Creative</p>
+                                        <div class="mx-4 d-flex justify-content-between">
+                                            <p class="fw-semibold mb-0 d-flex align-items-center gap-2"
+                                                style="font-size: 14px;">
+                                                <img src="images/iconoir--profile-circle.svg" alt="" width="20px">
+                                                Switch to Hirer
+                                            </p>
+                                            <img src="images/material-symbols-light--navigate-next.svg" alt="">
+                                        </div>
+                                        <hr class="w-100 m-0">
+                                        <p class="ms-4 mb-0 fw-semibold" style="font-size: 14px;">Edit My Availability
+                                        </p>
+                                        <p class="ms-4 mb-0" style="font-size: 12px;">Freelance (Available Now)</p>
+                                        <hr class="w-100 m-0">
+                                        <p class="ms-4 mb-0 fw-semibold" style="font-size: 14px;">Behance Profile</p>
+                                        <p class="ms-4 mb-0 fw-semibold" style="font-size: 14px;">Adobe Portfolio</p>
+                                        <p class="ms-4 mb-0 fw-semibold" style="font-size: 14px;">Stats & Insights</p>
+                                        <p class="ms-4 mb-0 fw-semibold" style="font-size: 14px;">Manage Freelance
+                                            Projects</p>
+                                        <p class="ms-4 mb-0 fw-semibold" style="font-size: 14px;">Purchases</p>
+                                        <p class="ms-4 mb-0 fw-semibold" style="font-size: 14px;">Services</p>
+                                        <hr class="w-100 m-0">
+                                        <p class="mx-4 mb-0 fw-semibold d-flex align-items-center justify-content-between"
+                                            style="font-size: 14px;">Manage Adobe ID
+                                            <img src="images/fluent--share-20-regular.svg" alt="">
+                                        </p>
+                                        <p class="mx-4 mb-0 fw-semibold d-flex align-items-center justify-content-between"
+                                            style="font-size: 14px;">Help
+                                            <img src="images/fluent--share-20-regular.svg" alt="">
+                                        </p>
+                                        <hr class="w-100 m-0">
+                                        <p class="ms-4 mb-0 fw-semibold" style="font-size: 14px;">Sign Out</p>
+                                    </div>
+                                </li>
+                            </ul>
+                        </a>
+                    </li>
+                    <li class="nav-item dropdown d-none d-lg-flex drip">
+                        <a href="#"><img src="images/imgi_132_default.png" alt="" width="60px"></a>
+                        <ul class="dropdown-menu"
+                            style=" position: absolute; left: 0%; right: auto; transform: translate(-84%, 13%);">
+                            <li>
+                                <div class="modal-content d-flex justify-content-center align-items-center"
+                                    style="width: 400px; height: 250px;">
+                                    <div class="rounded-1 d-flex align-items-center justify-content-between px-4"
+                                        style="background-color: #DEE8FF; height: 60px; width: 380px;">
+                                        <div class="d-flex gap-3">
+                                            <img src="images/logos--adobe-icon.svg" alt="">
+                                            <div class="">
+                                                <p class="fw-bold mb-0" style="font-size: 15px; color: #2C74FF;">
+                                                    Go to Adobe.com</p>
+                                                <p class="mb-0" style="font-size: 10px; color: #2C74FF;">
+                                                    Aceess your apps, files, services & more</p>
+                                            </div>
+                                        </div>
+                                        <img src="images/ep--right.svg" alt="">
+                                    </div>
+                                    <div class="rounded-1 d-flex align-items-center justify-content-between px-4 mt-2"
+                                        style="background-color: #DEE8FF; height: 60px; width: 380px;">
+                                        <div class="d-flex gap-3">
+                                            <img src="images/Adobe-Express-Icon-PNG.png" alt=""
+                                                style="width: 35px; height: 35px;">
+                                            <div class="">
+                                                <p class="fw-bold mb-0" style="font-size: 15px; color: #2C74FF;">
+                                                    Get Adobe Express Free</p>
+                                                <p class="mb-0" style="font-size: 10px; color: #2C74FF;">
+                                                    Quickly make content from thousands of free templates</p>
+                                            </div>
+                                        </div>
+                                        <img src="images/ep--right.svg" alt="">
+                                    </div>
+                                    <div class="rounded-1 d-flex align-items-center justify-content-between px-4 mt-2"
+                                        style="background-color: #DEE8FF; height: 60px; width: 380px;">
+                                        <div class="d-flex gap-3">
+                                            <img src="images/pngwing.com.png" alt="" style="width: 40px; height: 40px;">
+                                            <div class="">
+                                                <p class="fw-bold mb-0" style="font-size: 15px; color: #2C74FF;">
+                                                    30-day Free Trial of Adobe Stock</p>
+                                                <p class="mb-0" style="font-size: 10px; color: #2C74FF;">
+                                                    835M+ assets, plus edit with ease using generative AI</p>
+                                            </div>
+                                        </div>
+                                        <img src="images/ep--right.svg" alt="">
+                                    </div>
+                                    <div class="rounded-1 d-flex align-items-center justify-content-between px-4 mt-2"
+                                        style="background-color: #DEE8FF; height: 60px; width: 380px;">
+                                        <div class="d-flex gap-3">
+                                            <img src="images/ri--behance-fill.svg" alt="">
+                                            <div class="">
+                                                <p class="fw-bold mb-0" style="font-size: 15px; color: #2C74FF;">
+                                                    7 day free trail of Behance Pro</p>
+                                                <p class="mb-0" style="font-size: 10px; color: #2C74FF;">
+                                                    Super charge your creative career with Behance pro</p>
+                                            </div>
+                                        </div>
+                                        <img src="images/ep--right.svg" alt="">
+                                    </div>
+                                </div>
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- Dark Overlay on navbar toggle-->
+        <div id="overlay"></div>
+        <hr class="w-100 m-0" style="margin-top: -13px !important;">
+
+        <!-- Hiring on Behance -->
+        <div class="align-items-center d-flex hireScroll2 bg-white mt-2"
+            style="height: 40px; max-width: 100%; overflow: scroll; white-space: nowrap; gap: 50px; top: 60px;">
+            <a class="fw-medium gap-2 d-flex align-items-center" href="#" style="font-size: 14px;">
+                <img src="images/hugeicons--job-search.svg" alt="" width="15px"> Hiring
+                Dashboard
+            </a>
+            <a class="fw-medium gap-2 d-flex align-items-center" href="#" style="font-size: 14px;">
+                <img src="images/material-symbols-light--search.svg" alt="" width="15px">
+                Freelancers
+            </a>
+            <a class="fw-medium gap-2 d-flex align-items-center text-primary" href="#" style="font-size: 14px;">
+                <img src="images/akar-icons--info.svg" alt="" width="15px"> Hiring On Behance
+            </a>
+            <a class="fw-medium gap-2 d-flex align-items-center" href="#" style="font-size: 14px;">
+                <img src="images/gala--add.svg" alt="" width="15px"> Create New Job
+            </a></li>
+        </div>
+    </div>
+
+    <hr class="w-100 m-0">
+
+    <!-- Hire page Hero Section -->
+    <div class="w-100 hero justify-content-center py-5 gap-4"
+        style="display: flex; flex-direction: column; align-items: center;">
+        <p class="fw-bold text-center mb-0" style="font-size: 4rem; line-height: 1;">Hire The World’s Best
+            <br>Freelancers on Behance
+        </p>
+        <h6 class="fs-6 text-center fw-normal mt-2">Skip the search. Get instant AI-powered matches. <a href=""
+                class="text-dark">Adobe Generative AI Terms</a></h6>
+        <form action="" role="search"
+            class="d-none d-lg-flex position-relative rounded-pill border-1 border-primary shadow px-2 align-items-center bg-white mt-2"
+            style="width: 55%; padding: 5px 0;">
+            <div class="px-3 py-2 bg-light" style="border-radius: 25px 8px 8px 25px;">
+                <p class="fs-6 mb-0 text-primary">I'm looking for</p>
+            </div>
+            <input class="border-0 ms-2 text-primary" type="text" style="width: 60%; outline: none;"
+                placeholder="an illustration for my pet food company, budget $800">
+            <button class="rounded-pill border-0 ms-auto d-flex align-items-center"
+                style="width: 40px; height: 40px; background: linear-gradient(90deg, #2C74FF, #0021B0);"><img
+                    src="images/ic--round-navigate-next.svg" alt="" width="30px"></button>
+        </form>
+        <form action="" class="d-flex d-lg-none gap-2 mt-2" style="flex-direction: column; width: 100% !important;">
+            <p class="mb-0 fw-bold" style="font-size: 12px !important;">I'm looking for</p>
+            <input type="text" placeholder="an illustrator for my pet food company, budget of $800"
+                style="height: 70px; border: 2px solid blue; border-radius: 10px;">
+            <button class="btn btn-primary rounded-5">Create my project</button>
+        </form>
+        <p class="mt-4 text-center" style="font-size: 12px !important;">By using Behance, you are agreeing to the Adobe
+            <a href="" class="text-dark">Terms of Use</a> and <a href="" class="text-dark">Privacy Policy</a>
+        </p>
+    </div>
+
+    <!-- Categories -->
+    <div class="py-4 d-flex justify-content-center align-items-center"
+        style="height: auto; background-color: #F7FAFF; flex-direction: column;">
+        <div
+            class="container-fluid row gap-2 d-flex align-items-center w-100 justify-content-lg-center px-5 categories cata">
+            <div class="rounded-3 col-1-5 col-lg-3 box d-flex align-items-center justify-content-center"
+                style="flex-direction: column; width: 250px; height: 200px; background-image: url(images/hire-landing-graphic-design.webp); background-size: cover; background-position: center;">
+                <p class="fw-bold fs-6 text-white">Graphic Design</p>
+                <img src="images/avatars-graphic-design.1x.webp" alt="" width="100px" class="d-none">
+            </div>
+            <div class="rounded-3 col-1-5 col-lg-3 box d-flex align-items-center justify-content-center"
+                style="flex-direction: column; width: 250px; height: 200px; background-image: url(images/hire-landing-cat-logo-design.webp); background-size: cover; background-position: center">
+                <p class="fw-bold fs-6 text-white">Logo Design</p>
+                <img src="images/avatars-logo-design.1x.webp" alt="" width="100px" class="d-none">
+            </div>
+            <div class="rounded-3 col-1-5 col-lg-3 box d-flex align-items-center justify-content-center"
+                style="flex-direction: column; width: 250px; height: 200px; background-image: url(images/hire-landing-cat-branding.webp); background-size: cover; background-position: center">
+                <p class="fw-bold fs-6 text-white">Branding Services</p>
+                <img src="images/avatars-branding-services.1x.webp" alt="" width="100px" class="d-none">
+            </div>
+            <div class="rounded-3 col-1-5 col-lg-3 box d-flex align-items-center justify-content-center"
+                style="flex-direction: column; width: 250px; height: 200px; background-image: url(images/hire-landing-cat-web.webp); background-size: cover; background-position: center">
+                <p class="fw-bold fs-6 text-white">Website Design</p>
+                <img src="images/avatars-website-design.1x.webp" alt="" width="100px" class="d-none">
+            </div>
+            <div class="rounded-3 col-1-5 col-lg-3 box d-flex align-items-center justify-content-center"
+                style="flex-direction: column; width: 250px; height: 200px; background-image: url(images/hire-landing-cat-social.webp); background-size: cover; background-position: center">
+                <p class="fw-bold fs-6 text-white">Social Media Design</p>
+                <img src="images/avatars-social-media-design.1x.webp" alt="" width="100px" class="d-none">
+            </div>
+            <div class="rounded-3 col-1-5 col-lg-3 box d-flex align-items-center justify-content-center"
+                style="flex-direction: column; width: 250px; height: 200px; background-image: url(images/hire-landing-cat-illustration.webp); background-size: cover; background-position: center; background-color: rgb(5, 0, 34, 0.5); background-blend-mode: overlay">
+                <p class="fw-bold fs-6 text-white">Illustrations</p>
+                <img src="images/avatars-illustrations.1x.webp" alt="" width="100px" class="d-none">
+            </div>
+            <div class="rounded-3 col-1-5 col-lg-3 box d-flex align-items-center justify-content-center"
+                style="flex-direction: column; width: 250px; height: 200px; background-image: url(images/hire-landing-cat-architecture.webp); background-size: cover; background-position: center">
+                <p class="fw-bold fs-6 text-white text-center">Anterior & Interior Design</p>
+                <img src="images/avatars-architecture-interior-design.1x.webp" alt="" width="100px"
+                    class="d-none text">
+            </div>
+            <div class="rounded-3 col-1-5 col-lg-3 box d-flex align-items-center justify-content-center"
+                style="flex-direction: column; width: 250px; height: 200px; background-image: url(images/hire-landing-cat-uiux.webp); background-size: cover; background-position: center">
+                <p class="fw-bold fs-6 text-white">UI/UX Design</p>
+                <img src="images/avatars-ui-ux-design.1x.webp" alt="" width="100px" class="d-none">
+            </div>
+        </div>
+        <button class="btn bg-white fw-semibold px-4 py-2 rounded-pill mt-3">Browse All Categories</button>
+    </div>
+
+    <!-- Why hire on behance -->
+    <div class="d-lg-flex w-100 align-items-center justify-content-center vh-auto py-3 gap-5 px-4"
+        style="background-color: #F7FAFF;">
+        <div class="whyHire">
+            <h6 class="fw-bold mb-1" style="font-size: 40px;">Why hire on Behance?</h6>
+            <h6 class="mb-1 fw-normal" style="font-size: 17px !important;">Hiring freelance talent on Behance is
+                seamless and secure.</h6>
+            <div class="d-flex align-items-center mt-3 gap-4">
+                <img src="images/imgi_226_default.png" alt="" width="30px">
+                <div>
+                    <p class="mb-0 fw-medium text-black" style="font-size: 15px;">Access to the world’s best creators
+                    </p>
+                    <p class="mb-0 text-dark" style="font-size: 15px;">Get matched from a pool of over 2 million
+                        qualified freelancers</p>
+                </div>
+            </div>
+            <div class="d-flex align-items-center mt-3 gap-4">
+                <img src="images/imgi_227_default.png" alt="" width="30px">
+                <div>
+                    <p class="mb-0 fw-medium text-black" style="font-size: 15px;">All the right tools in one place</p>
+                    <p class="mb-0 text-dark" style="font-size: 15px;">Start conversations, share files, and join video
+                        calls with candidates</p>
+                </div>
+            </div>
+            <div class="d-flex align-items-center mt-3 gap-4">
+                <img src="images/imgi_241_default.png" alt="" width="30px">
+                <div>
+                    <p class="mb-0 fw-medium text-black" style="font-size: 15px;">Secure payments</p>
+                    <p class="mb-0 text-dark" style="font-size: 15px;">Pay seamlessly and securely with a debit or
+                        credit card on Behance</p>
+                </div>
+            </div>
+            <div class="d-flex align-items-center mt-3 gap-4">
+                <span class="px-1 rounded-2 text-white"
+                    style="background: linear-gradient(90deg, #2C74FF, #0021B0); font-size: 10px;">PRO</span>
+                <div>
+                    <p class="mb-0 fw-medium text-black" style="font-size: 15px;">No platform fee with Behance Pro</p>
+                    <p class="mb-0 text-dark" style="font-size: 15px;">Platform fees are waived for freelancers with
+                        Behance Pro</p>
+                </div>
+            </div>
+            <div class="d-flex mt-3 gap-2">
+                <button class="btn bg-primary fw-bold rounded-pill px-4 text-white">Get Started</button>
+                <button class="btn bg-white fw-bold rounded-pill px-4">Browse Freelancers</button>
+            </div>
+        </div>
+        <img src="images/hire-landing-why.1x.webp" alt="" class="d-none d-lg-flex">
+    </div>
+
+    <!-- Our Freelancers -->
+    <div class="w-100 vh-auto py-4 px-5 ourFreelancers" style="background-color: #F7FAFF;">
+        <p class="text-primary fw-medium fs-6 mb-1">Our Freelancers</p>
+        <p class="text-black fw-bold mb-1 freeHeading" style="font-size: 3rem;">Hire top freelancers hand-selected
+            <br>by the Behance team
+        </p>
+        <div class="d-flex align-items-center">
+            <div class="d-flex gap-3 w-100 align-items-center justify-content-start"
+                style="overflow-x: auto !important; white-space: nowrap !important; width: fit-content !important; scrollbar-width: none !important;">
+                <h6 class="fw-semibold" style="font-size: 15px;">All</h6>
+                <h6 class="fw-semibold" style="font-size: 15px;">Logo Designers</h6>
+                <h6 class="fw-semibold" style="font-size: 15px;">Brand Designers</h6>
+                <h6 class="fw-semibold" style="font-size: 15px;">Illustrators</h6>
+                <h6 class="fw-semibold" style="font-size: 15px;">UI/UX Designers</h6>
+            </div>
+            <div class="d-none d-lg-flex ms-auto gap-2">
+                <div class="rounded-pill d-flex align-items-center justify-content-center"
+                    style="width: 30px; height: 30px; background-color: white; cursor: pointer;"><i
+                        class="bi bi-chevron-left"></i>
+                </div>
+                <div class="rounded-pill d-flex align-items-center justify-content-center"
+                    style="width: 30px; height: 30px; background-color: white; cursor: pointer;">
+                    <i class="bi bi-chevron-right"></i>
+                </div>
+            </div>
+        </div>
+        <div class="d-flex gap-3 mt-3 freelancerCards">
+            <div class="card align-items-center d-flex" style="width: 18rem; flex-direction: column;">
+                <div class="d-flex align-items-center" style="flex-direction: column;">
+                    <div class="d-flex gap-1">
+                        <img src="images/our core.png" alt="" width="90px">
+                        <img src="images/our core2.jpg" alt="" width="90px">
+                        <img src="images/our core3.jpg" alt="" width="90px">
+                    </div>
+                    <div class="rounded-pill d-flex align-items-end justify-content-end"
+                        style="width: 60px; height: 60px; background-image: url(images/francisco-rivero.webp);background-size: cover; background-position: center; margin-top: -15px;">
+                        <span class="px-1 rounded-2 text-white"
+                            style="background: linear-gradient(90deg, #2C74FF, #0021B0); font-size: 10px;">PRO</span>
+                    </div>
+                </div>
+                <div class="card-body align-items-center" style="display: flex; flex-direction: column;">
+                    <h6 class="card-title">Numan Qadir</h6>
+                    <a href="#" class="d-flex align-items-center gap-1 text-decoration-none" style="font-size: 12px;"><i
+                            class="bi bi-geo-alt-fill text-dark"></i>United Kingdom • <span
+                            class="text-success">Responds Quickly</span></a>
+                    <a href="#" class="btn btn-outline-none px-3 py-1 rounded-3 fw-bold text-primary mb-2"
+                        style="font-size: 12px;">105 Projects Completed</a>
+                    <a href="#" class="btn btn-outline-dark py-1 rounded-pill fw-bold"
+                        style="font-size: 12px; padding: 0 70px;">Hire Numan</a>
+                </div>
+            </div>
+            <div class="card align-items-center d-flex" style="width: 18rem; flex-direction: column;">
+                <div class="d-flex align-items-center" style="flex-direction: column;">
+                    <div class="d-flex gap-1">
+                        <img src="images/" alt="" width="90px">
+                        <img src="images/" alt="" width="90px">
+                        <img src="images/" alt="" width="90px">
+                    </div>
+                    <div class="rounded-pill d-flex align-items-end justify-content-end"
+                        style="width: 60px; height: 60px; background-image: url(images/imgi_13_harbor.webp);background-size: cover; background-position: center; margin-top: -15px;">
+                        <span class="px-1 rounded-2 text-white"
+                            style="background: linear-gradient(90deg, #2C74FF, #0021B0); font-size: 10px;">PRO</span>
+                    </div>
+                </div>
+                <div class="card-body align-items-center" style="display: flex; flex-direction: column;">
+                    <h6 class="card-title">Studio Moara</h6>
+                    <a href="#" class="d-flex align-items-center gap-1 text-decoration-none" style="font-size: 12px;"><i
+                            class="bi bi-geo-alt-fill text-dark"></i>Indonesia • <span class="text-success">Responds
+                            Quickly</span></a>
+                    <a href="#" class="btn btn-outline-none px-3 py-1 rounded-3 fw-bold text-primary mb-2"
+                        style="font-size: 12px;">97 Projects Completed</a>
+                    <a href="#" class="btn btn-outline-dark py-1 rounded-pill fw-bold"
+                        style="font-size: 12px; padding: 0 70px;">Hire Studio</a>
+                </div>
+            </div>
+            <div class="card align-items-center d-flex" style="width: 18rem; flex-direction: column;">
+                <div class="d-flex align-items-center" style="flex-direction: column;">
+                    <div class="d-flex gap-1">
+                        <img src="images/imgi_108_f68b11233570583.Y3JvcCwxMzgwLDEwODAsMjcwLDA.png" alt="" width="90px">
+                        <img src="images/imgi_109_da5846230645445.Y3JvcCwzMDQ5LDIzODUsNzg0LDA.png" alt="" width="90px">
+                        <img src="images/imgi_110_dbfed0233070725.Y3JvcCw0NjAyLDM2MDAsOTU2LDA.png" alt="" width="90px">
+                    </div>
+                    <div class="rounded-pill d-flex align-items-end justify-content-end"
+                        style="width: 60px; height: 60px; background-image: url(images/imgi_19_tiago.webp);background-size: cover; background-position: center; margin-top: -15px;">
+                        <span class="px-1 rounded-2 text-white"
+                            style="background: linear-gradient(90deg, #2C74FF, #0021B0); font-size: 10px;">PRO</span>
+                    </div>
+                </div>
+                <div class="card-body align-items-center" style="display: flex; flex-direction: column;">
+                    <h6 class="card-title">Tiago Leitao</h6>
+                    <a href="#" class="d-flex align-items-center gap-1 text-decoration-none" style="font-size: 12px;"><i
+                            class="bi bi-geo-alt-fill text-dark"></i>Portugal • <span class="text-success">Responds
+                            Quickly</span></a>
+                    <a href="#" class="btn btn-outline-none px-3 py-1 rounded-3 fw-bold text-primary mb-2"
+                        style="font-size: 12px;">87 Projects Completed</a>
+                    <a href="#" class="btn btn-outline-dark py-1 rounded-pill fw-bold"
+                        style="font-size: 12px; padding: 0 70px;">Hire Tiago</a>
+                </div>
+            </div>
+            <div class="card align-items-center d-flex" style="width: 18rem; flex-direction: column;">
+                <div class="d-flex align-items-center" style="flex-direction: column;">
+                    <div class="d-flex gap-1">
+                        <img src="images/imgi_108_f68b11233570583.Y3JvcCwxMzgwLDEwODAsMjcwLDA.png" alt="" width="90px">
+                        <img src="images/imgi_109_da5846230645445.Y3JvcCwzMDQ5LDIzODUsNzg0LDA.png" alt="" width="90px">
+                        <img src="images/imgi_110_dbfed0233070725.Y3JvcCw0NjAyLDM2MDAsOTU2LDA.png" alt="" width="90px">
+                    </div>
+                    <div class="rounded-pill d-flex align-items-end justify-content-end"
+                        style="width: 60px; height: 60px; background-image: url(images/imgi_14_danny.webp);background-size: cover; background-position: center; margin-top: -15px;">
+                        <span class="px-1 rounded-2 text-white"
+                            style="background: linear-gradient(90deg, #2C74FF, #0021B0); font-size: 10px;">PRO</span>
+                    </div>
+                </div>
+                <div class="card-body align-items-center" style="display: flex; flex-direction: column;">
+                    <h6 class="card-title">Zubair Iqbal</h6>
+                    <a href="#" class="d-flex align-items-center gap-1 text-decoration-none" style="font-size: 12px;"><i
+                            class="bi bi-geo-alt-fill text-dark"></i>United Kingdom • <span
+                            class="text-success">Responds Quickly</span></a>
+                    <a href="#" class="btn btn-outline-none px-3 py-1 rounded-3 fw-bold text-primary mb-2"
+                        style="font-size: 12px;">82 Projects Completed</a>
+                    <a href="#" class="btn btn-outline-dark py-1 rounded-pill fw-bold"
+                        style="font-size: 12px; padding: 0 70px;">Hire Zubair</a>
+                </div>
+            </div>
+            <div class="card align-items-center d-flex" style="width: 18rem; flex-direction: column;">
+                <div class="d-flex align-items-center" style="flex-direction: column;">
+                    <div class="d-flex gap-1">
+                        <img src="images/imgi_108_f68b11233570583.Y3JvcCwxMzgwLDEwODAsMjcwLDA.png" alt="" width="90px">
+                        <img src="images/imgi_109_da5846230645445.Y3JvcCwzMDQ5LDIzODUsNzg0LDA.png" alt="" width="90px">
+                        <img src="images/imgi_110_dbfed0233070725.Y3JvcCw0NjAyLDM2MDAsOTU2LDA.png" alt="" width="90px">
+                    </div>
+                    <div class="rounded-pill d-flex align-items-end justify-content-end"
+                        style="width: 60px; height: 60px; background-image: url(images/imgi_15_kate.webp);background-size: cover; background-position: center; margin-top: -15px;">
+                        <span class="px-1 rounded-2 text-white"
+                            style="background: linear-gradient(90deg, #2C74FF, #0021B0); font-size: 10px;">PRO</span>
+                    </div>
+                </div>
+                <div class="card-body align-items-center" style="display: flex; flex-direction: column;">
+                    <h6 class="card-title">Sourav M</h6>
+                    <a href="#" class="d-flex align-items-center gap-1 text-decoration-none" style="font-size: 12px;"><i
+                            class="bi bi-geo-alt-fill text-dark"></i>United Kingdom • <span
+                            class="text-success">Responds Quickly</span></a>
+                    <a href="#" class="btn btn-outline-none px-3 py-1 rounded-3 fw-bold text-primary mb-2"
+                        style="font-size: 12px;">70 Projects Completed</a>
+                    <a href="#" class="btn btn-outline-dark py-1 rounded-pill fw-bold"
+                        style="font-size: 12px; padding: 0 70px;">Hire Sourav</a>
+                </div>
+            </div>
+            <div class="card align-items-center d-flex" style="width: 18rem; flex-direction: column;">
+                <div class="d-flex align-items-center" style="flex-direction: column;">
+                    <div class="d-flex gap-1">
+                        <img src="images/imgi_108_f68b11233570583.Y3JvcCwxMzgwLDEwODAsMjcwLDA.png" alt="" width="90px">
+                        <img src="images/imgi_109_da5846230645445.Y3JvcCwzMDQ5LDIzODUsNzg0LDA.png" alt="" width="90px">
+                        <img src="images/imgi_110_dbfed0233070725.Y3JvcCw0NjAyLDM2MDAsOTU2LDA.png" alt="" width="90px">
+                    </div>
+                    <div class="rounded-pill d-flex align-items-end justify-content-end"
+                        style="width: 60px; height: 60px; background-image: url(images/imgi_21_maria.webp);background-size: cover; background-position: center; margin-top: -15px;">
+                        <span class="px-1 rounded-2 text-white"
+                            style="background: linear-gradient(90deg, #2C74FF, #0021B0); font-size: 10px;">PRO</span>
+                    </div>
+                </div>
+                <div class="card-body align-items-center" style="display: flex; flex-direction: column;">
+                    <h6 class="card-title">Cubex Design</h6>
+                    <a href="#" class="d-flex align-items-center gap-1 text-decoration-none" style="font-size: 12px;"><i
+                            class="bi bi-geo-alt-fill text-dark"></i>United Kingdom • <span
+                            class="text-success">Responds Quickly</span></a>
+                    <a href="#" class="btn btn-outline-none px-3 py-1 rounded-3 fw-bold text-primary mb-2"
+                        style="font-size: 12px;">56 Projects Completed</a>
+                    <a href="#" class="btn btn-outline-dark py-1 rounded-pill fw-bold"
+                        style="font-size: 12px; padding: 0 70px;">Hire Cubex</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-3 gap-2 w-100 hireBtn"
+            style="display: flex !important; align-items: center; justify-content: center;">
+            <button class="btn bg-white fw-bold rounded-pill px-4">Get Started</button>
+            <button class="btn btn-primary fw-bold rounded-pill px-4">Browse Freelancers</button>
+        </div>
+    </div>
+
+    <!-- How it Works -->
+    <div class="d-flex align-items-center justify-content-center px-5 py-4"
+        style="flex-direction: column; background-color: #F7FAFF;">
+        <p class="fw-bold text-primary fs-5 mb-1">How it works</p>
+        <p class="text-black fw-bold mb-1 freeHeading text-center" style="font-size: 3rem;">Hiring on Behance <br>is
+            easy & secure.</p>
+        <div class="d-lg-flex gap-3 workCard">
+            <div class="card shadow" style="width: 23rem; border: 1px solid blue;">
+                <div class="card-body d-flex align-items-center gap-3" style="flex-direction: column;">
+                    <img src="images/imgi_222_default.png" alt="" width="30px">
+                    <div class="">
+                        <p class="card-text fw-semibold mb-1 text-primary">1. Review recommendations</p>
+                        <p class="card-text fw-semibold mb-1">Share you requirements with recommended <br>freelancers
+                            and review their proposals.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="card shadow" style="width: 23rem;">
+                <div class="card-body d-flex align-items-center gap-3" style="flex-direction: column;">
+                    <img src="images/imgi_223_default.png" alt="" width="30px">
+                    <div class="">
+                        <p class="card-text fw-semibold mb-1">2. Hire & Collaborate</p>
+                        <p class="card-text fw-semibold mb-1">Start conversations, share files, and join<br>video calls
+                            to discuss project details.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="card shadow" style="width: 23rem;">
+                <div class="card-body d-flex align-items-center gap-3" style="flex-direction: column;">
+                    <img src="images/imgi_213_default.png" alt="" width="30px">
+                    <div class="">
+                        <p class="card-text fw-semibold mb-1">3. Pay Securely on Platform</p>
+                        <p class="card-text fw-semibold mb-1">Pay seamlessly with a debit or credit card on<br>Behance.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <img src="images/hire-landing-how-1.1x.webp" alt="" width="91%" class="mt-3 shadow d-none d-lg-flex">
+        <button class="btn bg-primary fw-bold rounded-pill px-4 text-white mt-4">Get Started</button>
+    </div>
+
+    <!-- Success Stories -->
+    <div class="w-100 py-4 px-5 success" style="background-color: #F7FAFF;">
+        <p class="fw-bold text-primary fs-5 mb-0">Success Stories</p>
+        <p class="text-black fw-bold mb-1 freeHeading" style="font-size: 3rem;">See what clients are saying.</p>
+        <p class="fw-semibold text-black fs-6 mb-0">Learn firsthand why 98% of clients recommend their Behance
+            freelancer.</p>
+        <div class="d-flex gap-3 mt-3 freelancerCards">
+            <div class="card" style="width: 21rem;">
+                <div class="card-body">
+                    <p class="card-text" style="font-size: 18px; text-align: start;">Amazing work as usual! This is my
+                        <br>second time
+                        working with Enrico <br>and it won't be the last. He created <br>some awesome design assets for
+                        a <br>project that help me elevate the <br>overall brand identity in a <br>professional and
+                        timely manor.
+                    </p>
+                    <div class="d-flex gap-2 mt-4">
+                        <div class="rounded-pill"
+                            style="width: 30px; height: 30px; background-image: url(images/ulysses-design-co.webp); background-size: cover; background-position: center;">
+                        </div>
+                        <p class="fw-semibold">Ulysses Design co</p>
+                    </div>
+                </div>
+            </div>
+            <div class="card" style="width: 21rem;">
+                <div class="card-body">
+                    <p class="card-text" style="font-size: 18px; text-align: start">Amazing work as usual! This is my
+                        <br>second time
+                        working with Enrico <br>and it won't be the last. He created <br>some awesome design assets for
+                        a <br>project that help me elevate the <br>overall brand identity in a <br>professional and
+                        timely manor.
+                    </p>
+                    <div class="d-flex gap-2 mt-4">
+                        <div class="rounded-pill"
+                            style="width: 30px; height: 30px; background-image: url(images/ulysses-design-co.webp); background-size: cover; background-position: center;">
+                        </div>
+                        <p class="fw-semibold">Ulysses Design co</p>
+                    </div>
+                </div>
+            </div>
+            <div class="card" style="width: 21rem;">
+                <div class="card-body">
+                    <p class="card-text" style="font-size: 18px; text-align: start">Amazing work as usual! This is my
+                        <br>second time
+                        working with Enrico <br>and it won't be the last. He created <br>some awesome design assets for
+                        a <br>project that help me elevate the <br>overall brand identity in a <br>professional and
+                        timely manor.
+                    </p>
+                    <div class="d-flex gap-2 mt-4">
+                        <div class="rounded-pill"
+                            style="width: 30px; height: 30px; background-image: url(images/kira-koroknai.webp); background-size: cover; background-position: center;">
+                        </div>
+                        <p class="fw-semibold">Ulysses Design co</p>
+                    </div>
+                </div>
+            </div>
+            <div class="card" style="width: 21rem;">
+                <div class="card-body">
+                    <p class="card-text" style="font-size: 18px; text-align: start">Amazing work as usual! This is my
+                        <br>second time
+                        working with Enrico <br>and it won't be the last. He created <br>some awesome design assets for
+                        a <br>project that help me elevate the <br>overall brand identity in a <br>professional and
+                        timely manor.
+                    </p>
+                    <div class="d-flex gap-2 mt-4">
+                        <div class="rounded-pill"
+                            style="width: 30px; height: 30px; background-image: url(images/oktay-taimour.webp); background-size: cover; background-position: center;">
+                        </div>
+                        <p class="fw-semibold">Ulysses Design co</p>
+                    </div>
+                </div>
+            </div>
+            <div class="card" style="width: 21rem;">
+                <div class="card-body">
+                    <p class="card-text" style="font-size: 18px; text-align: start">Amazing work as usual! This is my
+                        <br>second time
+                        working with Enrico <br>and it won't be the last. He created <br>some awesome design assets for
+                        a <br>project that help me elevate the <br>overall brand identity in a <br>professional and
+                        timely manor.
+                    </p>
+                    <div class="d-flex gap-2 mt-4">
+                        <div class="rounded-pill"
+                            style="width: 30px; height: 30px; background-image: url(images/max-hofert.webp); background-size: cover; background-position: center;">
+                        </div>
+                        <p class="fw-semibold">Ulysses Design co</p>
+                    </div>
+                </div>
+            </div>
+            <div class="card" style="width: 21rem;">
+                <div class="card-body">
+                    <p class="card-text" style="font-size: 18px; text-align: start">Amazing work as usual! This is my
+                        <br>second time
+                        working with Enrico <br>and it won't be the last. He created <br>some awesome design assets for
+                        a <br>project that help me elevate the <br>overall brand identity in a <br>professional and
+                        timely manor.
+                    </p>
+                    <div class="d-flex gap-2 mt-4">
+                        <div class="rounded-pill"
+                            style="width: 30px; height: 30px; background-image: url(images/egzona-morina.webp); background-size: cover; background-position: center;">
+                        </div>
+                        <p class="fw-semibold">Ulysses Design co</p>
+                    </div>
+                </div>
+            </div>
+            <div class="card" style="width: 21rem;">
+                <div class="card-body">
+                    <p class="card-text" style="font-size: 18px; text-align: start">Amazing work as usual! This is my
+                        <br>second time
+                        working with Enrico <br>and it won't be the last. He created <br>some awesome design assets for
+                        a <br>project that help me elevate the <br>overall brand identity in a <br>professional and
+                        timely manor.
+                    </p>
+                    <div class="d-flex gap-2 mt-4">
+                        <div class="rounded-pill"
+                            style="width: 30px; height: 30px; background-image: url(images/rosmil-garcia.webp); background-size: cover; background-position: center;">
+                        </div>
+                        <p class="fw-semibold">Rosmil-garcia</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="d-flex mt-3 gap-2 w-100"
+            style="display: grid !important; place-items: center !important; grid-auto-flow: column; justify-content: center; align-items: center;">
+            <button class="btn bg-primary fw-bold rounded-pill px-4 text-white">Get Started</button>
+            <button class="btn bg-white fw-bold rounded-pill px-4">Browse Freelancers</button>
+        </div>
+    </div>
+
+    <!-- Hiring on behalf of your company -->
+    <div class="w-100 d-flex align-items-center justify-center-center vh-auto py-5 hiring"
+        style="background-color: #F7FAFF; padding: 50px 80px;">
+        <div class="rounded-3 bg-white d-flex gap-3 align-items-center justify-center-center py-5 px-3"
+            style="width: 100%; flex-direction: column;">
+            <p class="text-black fw-bold mb-1 freeHeading text-center" style="font-size: 4rem;">Hiring on behalf <br>of
+                your company?</p>
+            <p class="fw-semibold text-black fs-6 mb-0 text-center">We’re working on a new offering to help you find the
+                perfect creative talent <br> for your needs.</p>
+            <button class="btn bg-primary fw-bold rounded-pill px-4 text-white mt-3">Learn about Recruiter Pro</button>
+        </div>
+    </div>
+
+    <!-- Hire Confidently -->
+    <div class="w-100 px-4 py-5 d-flex gap-4"
+        style="background-image: url(images/hire-bg.webp); background-size: cover; background-position: center; height: auto; background-color: rgba(15, 15, 15, 0.5); background-blend-mode: overlay; display: flex !important; flex-direction: column; justify-content: center !important; align-items: center !important;">
+        <p class="fw-semibold text-white fs-6 mb-0 text-center">Hire Confidently</p>
+        <p class="text-white fw-bold mb-1 freeHeading text-center" style="font-size: 4rem; line-height: 1;">Tap into the
+            world’s <br>largest creative community.</p>
+        <div class="d-lg-flex gap-3 hireCard">
+            <div class="card rounded-4 py-4" style="width: 23rem;">
+                <div class="card-body d-flex" style="flex-direction: column; justify-content: center !important;">
+                    <div class=" d-flex align-items-center justify-center-center"
+                        style="flex-direction: column; align-items: center !important; justify-content: center !important;">
+                        <p class="card-text fw-bold fs-4 mb-1 text-center">50M+</p>
+                        <p class="card-text fw-semibold mb-0 text-center">Over 50 million members in the <br> Behance
+                            community</p>
+                    </div>
+                </div>
+            </div>
+            <div class="card rounded-4 py-4" style="width: 23rem;">
+                <div class="card-body d-flex align-items-center gap-3 justify-center-center"
+                    style="flex-direction: column; justify-content: center !important;">
+                    <div class="">
+                        <p class="card-text fw-bold mb-1 text-center fs-4">Billion</p>
+                        <p class="card-text fw-semibold mb-0 text-center">Creative work gets seen billions of times
+                            <br>every year
+                            on
+                            Behance
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="card rounded-4 py-4" style="width: 23rem;">
+                <div class="card-body d-flex align-items-center gap-3 justify-center-center"
+                    style="flex-direction: column;">
+                    <div class="">
+                        <p class="card-text fw-bold mb-1 fs-4 text-center">2006</p>
+                        <p class="card-text fw-semibold mb-1 text-center">Founded in 2006, Behance has been a trusted
+                            network
+                            for over 15 years</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="mt-3 gap-2 w-100 hireBtn"
+            style="display: flex !important; align-items: center; justify-content: center;">
+            <button class="btn bg-white fw-bold rounded-pill px-4">Get Started</button>
+            <button class="btn btn-outline-light fw-bold rounded-pill px-4">Browse Freelancers</button>
+        </div>
+    </div>
+
+    <!-- footer 1 -->
+    <div class="d-lg-flex w-100 vh-auto py-5 px-5 footer gap-5"
+        style="background-color: black; color: white; justify-content: center;">
+        <div class="footer1">
+            <p class="fs-5 fw-bold">Browse more designers <br>available for hire</p>
+            <ul style="list-style: none !important;" class="p-0">
+                <li><a href="#" class="text-white fw-semibold text-decoration-none">Graphic Designer</a></li>
+                <li><a href="#" class="text-white fw-semibold text-decoration-none">Brand Designer</a></li>
+                <li><a href="#" class="text-white fw-semibold text-decoration-none">UI/UX Designer</a></li>
+                <li><a href="#" class="text-white fw-semibold text-decoration-none">Illustrators</a></li>
+                <li><a href="#" class="text-white fw-semibold text-decoration-none">Logo Designers</a></li>
+                <li><a href="#" class="text-white fw-semibold text-decoration-none">Interaction Designers</a></li>
+                <li><a href="#" class="text-white fw-semibold text-decoration-none">Art Directors</a></li>
+                <li><a href="#" class="text-white fw-semibold text-decoration-none">Photographers</a></li>
+                <li><a href="#" class="text-white fw-semibold text-decoration-none">Web Designers</a></li>
+                <li><a href="#" class="text-white fw-semibold text-decoration-none">Industrial Designers</a></li>
+                <li><a href="#" class="text-white fw-semibold text-decoration-none">Architects</a></li>
+                <li><a href="#" class="text-white fw-semibold text-decoration-none">Motion Graphic Designers</a></li>
+                <li><a href="#" class="text-white fw-semibold text-decoration-none">Fashion Artists</a></li>
+                <li><a href="#" class="text-white fw-semibold text-decoration-none">3D Artists</a></li>
+                <li><a href="#" class="text-white fw-semibold text-decoration-none">Comic Artists</a></li>
+            </ul>
+        </div>
+        <div class="footer1">
+            <p class="fs-5 fw-bold">Browse top creative <br>services</p>
+            <ul style="list-style: none !important;" class="p-0">
+                <li><a href="#" class="text-white fw-semibold text-decoration-none">Logo Designer</a></li>
+                <li><a href="#" class="text-white fw-semibold text-decoration-none">Branding Services</a></li>
+                <li><a href="#" class="text-white fw-semibold text-decoration-none">Social Media Designer</a></li>
+                <li><a href="#" class="text-white fw-semibold text-decoration-none">Website Design</a></li>
+                <li><a href="#" class="text-white fw-semibold text-decoration-none">Illustrations</a></li>
+                <li><a href="#" class="text-white fw-semibold text-decoration-none">Packaging Design</a></li>
+                <li><a href="#" class="text-white fw-semibold text-decoration-none">Landing Page Design</a></li>
+                <li><a href="#" class="text-white fw-semibold text-decoration-none">UI/UX Design</a></li>
+                <li><a href="#" class="text-white fw-semibold text-decoration-none">Architectural & Interoir Design</a>
+                </li>
+                <li><a href="#" class="text-white fw-semibold text-decoration-none">Portraits</a></li>
+                <li><a href="#" class="text-white fw-semibold text-decoration-none">Comics & Character Design</a></li>
+                <li><a href="#" class="text-white fw-semibold text-decoration-none">Graphics for Streamers</a></li>
+                <li><a href="#" class="text-white fw-semibold text-decoration-none">Mentorship</a></li>
+                <li><a href="#" class="text-white fw-semibold text-decoration-none">Sound Design</a></li>
+                <li><a href="#" class="text-white fw-semibold text-decoration-none">Invitaion Design</a></li>
+            </ul>
+        </div>
+        <div class="footer1">
+            <p class="fs-5 fw-bold">Hiring Freelancers on <br> Behance</p>
+            <ul style="list-style: none !important;" class="p-0">
+                <li><a href="#" class="text-white fw-semibold text-decoration-none">How to hire freelancers artists on
+                        <br>
+                        behance</a></li>
+                <li><a href="#" class="text-white fw-semibold text-decoration-none">New way to hire freelancers on <br>
+                        Behance: Book a service</a>
+                </li>
+                <li><a href="#" class="text-white fw-semibold text-decoration-none">Hire creative talent for your next
+                        <br>Freelance project on Behance</a>
+                </li>
+                <li><a href="#" class="text-white fw-semibold text-decoration-none">Help Center: Hiring on Behance</a>
+                </li>
+            </ul>
+        </div>
+        <div class="gap-3 d-flex" style="flex-direction: column;">
+            <div class="card rounded-4 py-4" style="width: 18rem; background-color: #242424; color: white;">
+                <div class="card-body d-flex" style="flex-direction: column; justify-content: center !important;">
+                    <div class=" d-flex align-items-center justify-center-center py-2 gap-2 px-2"
+                        style="flex-direction: column; align-items: center !important; justify-content: center !important;">
+                        <p class="card-text fw-bold fs-5 mb-1 text-center">Looking for more designers to hire? Search
+                            all available full time and freelance designers now</p>
+                        <button class="btn bg-white rounded-pill fw-semibold text-black">Start Searching now</button>
+                    </div>
+                </div>
+            </div>
+            <div class="card rounded-4 py-4" style="width: 18rem; background-color: #242424; color: white;">
+                <div class="card-body d-flex" style="flex-direction: column; justify-content: center !important;">
+                    <div class=" d-flex align-items-center justify-center-center gap-2 px-2"
+                        style="flex-direction: column; align-items: center !important; justify-content: center !important; padding: 2px 0 !important;">
+                        <p class="card-text fw-bold fs-5 mb-1 text-center">Hiring? We’ll help you find a freelancer: get
+                            matched with hand-picked recommendations.</p>
+                        <button class="btn bg-white rounded-pill fw-semibold text-black">Start Searching now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div style="background-color: black;">
+        <img src="images/creator-pro-upsell-banner-border.webp" alt="" width="100%" style="margin-bottom: -16px;" >
+    </div>
+
+    <!-- Footer 2 -->
+    <div class="w-100 px-5 py-2 bg-white footer2">
+        <p class="fs-6 mb-0 text-center"><span class="fw-semibold">Upgrade to Behance Pro today:</span> Get advanced
+            analytics, a custom
+            portfolio website, and more features to grow your creative career. <span
+                class="fw-semibold text-primary">Start your 7 day free trial</span></p>
+    </div>
+
+    <!-- Footer 3 -->
+    <div class="d-flex justify-content-center vh-auto py-3 px-3 align-items-center  footer2"
+        style="background-color: black; flex-direction: column;">
+        <div class="d-lg-flex w-100 vh-auto py-2 px-5 gap-5 footer"
+            style="background-color: black; color: white; justify-content: space-between;">
+            <div class="footer1">
+                <img src="images/white behance.png" alt="" width="200px">
+            </div>
+            <div class="footer1">
+                <p class="fs-5 fw-bold">Built for creatives</p>
+                <ul style="list-style: none !important;" class="p-0">
+                    <li><a href="#" class="text-white fw-semibold text-decoration-none">Try Behance Pro</a></li>
+                    <li><a href="#" class="text-white fw-semibold text-decoration-none">Find Inspiration</a></li>
+                    <li><a href="#" class="text-white fw-semibold text-decoration-none">Get Hired</a></li>
+                    <li><a href="#" class="text-white fw-semibold text-decoration-none">Set Creative Assets</a></li>
+                    <li><a href="#" class="text-white fw-semibold text-decoration-none">Sell Freelance Services</a></li>
+                </ul>
+            </div>
+            <div class="footer1">
+                <p class="fs-5 fw-bold">Find Talent</p>
+                <ul style="list-style: none !important;" class="p-0">
+                    <li><a href="#" class="text-white fw-semibold text-decoration-none">Post a Job</a></li>
+                    <li><a href="#" class="text-white fw-semibold text-decoration-none">Graphics Designer</a></li>
+                    <li><a href="#" class="text-white fw-semibold text-decoration-none">Photographers/a></li>
+                    <li><a href="#" class="text-white fw-semibold text-decoration-none">Video Editors</a></li>
+                    <li><a href="#" class="text-white fw-semibold text-decoration-none">Web Designers</a></li>
+                    <li><a href="#" class="text-white fw-semibold text-decoration-none">Illustrators</a></li>
+                </ul>
+            </div>
+            <div class="footer1">
+                <p class="fs-5 fw-bold">Behance</p>
+                <ul style="list-style: none !important;" class="p-0">
+                    <li><a href="#" class="text-white fw-semibold text-decoration-none">About Behance</a></li>
+                    <li><a href="#" class="text-white fw-semibold text-decoration-none">Adobe Portfolio</a></li>
+                    <li><a href="#" class="text-white fw-semibold text-decoration-none">Download the App</a></li>
+                    <li><a href="#" class="text-white fw-semibold text-decoration-none">Blog</a></li>
+                    <li><a href="#" class="text-white fw-semibold text-decoration-none">Carears</a></li>
+                    <li><a href="#" class="text-white fw-semibold text-decoration-none">Help center</a></li>
+                    <li><a href="#" class="text-white fw-semibold text-decoration-none">Contact Us</a></li>
+                    <li><a href="#" class="text-white fw-semibold text-decoration-none">Login</a></li>
+                </ul>
+            </div>
+            <div class="footer1">
+                <p class="fs-5 fw-bold">Social</p>
+                <ul style="list-style: none !important;" class="p-0">
+                    <li><a href="#"
+                            class="text-white fw-semibold text-decoration-none d-flex align-items-center gap-2"><i
+                                class="bi bi-instagram"></i>Instagram</a></li>
+                    <li><a href="#"
+                            class="text-white fw-semibold text-decoration-none d-flex align-items-center gap-2"><i
+                                class="bi bi-twitter-x"></i>Twitter</a></li>
+                    <li><a href="#"
+                            class="text-white fw-semibold text-decoration-none d-flex align-items-center gap-2"><i
+                                class="bi bi-pinterest"></i>Pinterest</a></li>
+                    <li><a href="#"
+                            class="text-white fw-semibold text-decoration-none d-flex align-items-center gap-2"><i
+                                class="bi bi-facebook"></i>Facebook</a></li>
+                    <li><a href="#"
+                            class="text-white fw-semibold text-decoration-none d-flex align-items-center gap-2"><i
+                                class="bi bi-linkedin"></i>LinkedIn</a></li>
+                </ul>
+            </div>
+        </div>
+        <hr style="width: 95%; color: white;">
+        <ul class="d-flex align-items-center gap-2 justify-content-between flex-wrap" style=" list-style:
+            none; align-items: center !important; justify-content: center !important;">
+            <li><a href="#" class="text-white text-decoration-none"
+                    style="text-align: center !important; font-size: 12px !important;"></a></li>
+            <li><a href="#" class="text-white text-decoration-none"
+                    style="text-align: center !important; font-size: 12px !important;">© 2025 Adobe
+                    Inc. All rights reserved.</a></li>
+            <li><a href="#" class="text-white text-decoration-none"
+                    style="text-align: center !important; font-size: 12px !important;">English</a>
+            </li>
+            <li><a href="#" class="text-white text-decoration-none"
+                    style="text-align: center !important; font-size: 12px !important;">TOU</a></li>
+            <li><a href="#" class="text-white text-decoration-none"
+                    style="text-align: center !important; font-size: 12px !important;">Privacy</a>
+            </li>
+            <li><a href="#" class="text-white text-decoration-none"
+                    style="text-align: center !important; font-size: 12px !important;">Community</a>
+            </li>
+            <li><a href="#" class="text-white text-decoration-none"
+                    style="text-align: center !important; font-size: 12px !important;">Cookie
+                    Preferences</a></li>
+            <li><a href="#" class="text-white text-decoration-none"
+                    style="text-align: center !important; font-size: 12px !important;">Do not sell
+                    or share my personal information</a>
+            </li>
+        </ul>
+    </div>
+
+
+
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+        crossorigin="anonymous"></script>
+    <script>
+        const collapseEl = document.getElementById('navbarSupportedContent');
+        const closeBtn = document.getElementById('closeNavbar');
+        const overlay = document.getElementById('overlay');
+
+        // When collapse opens
+        collapseEl.addEventListener('show.bs.collapse', () => {
+            overlay.classList.add('active');
+        });
+
+        // When collapse hides
+        collapseEl.addEventListener('hide.bs.collapse', () => {
+            overlay.classList.remove('active');
+        });
+
+        // Close navbar when clicking × button
+        closeBtn.addEventListener('click', () => {
+            const collapse = bootstrap.Collapse.getInstance(collapseEl);
+            collapse.hide();
+        });
+
+        // Also close when overlay is clicked
+        overlay.addEventListener('click', () => {
+            const collapse = bootstrap.Collapse.getInstance(collapseEl);
+            collapse.hide();
+        });
+    </script>
+</body>
+
+</html>
